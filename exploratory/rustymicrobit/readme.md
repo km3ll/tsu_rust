@@ -68,6 +68,7 @@ rustup show
 - Add cargo dependency
 
 ```bash
+cargo add cortex-m
 cargo add cortex-m-rt
 ```
 
@@ -159,17 +160,30 @@ probe-rs chip list | grep -i nrf52833
 # nRF52833_xxAA
 
 cargo embed --chip nRF52833_xxAA
+
+# Erasing ✔ 100% [####################]   4.00 KiB @  20.19 KiB/s (took 0s)                                                                                                  Programming ✔ 100% [####################]   4.00 KiB @  14.48 KiB/s (took 0s)                                                                                                     Finished in 0.48s
+# Done processing config profile default
 ```
 
-- Dump this chip info into a configuration file so I don't have to re-enter it the next time we run it by creating a `Embed.toml` file.
+- Dump this chip info into a configuration file, so I don't have to re-enter it the next time we run it by creating a `Embed.toml` file.
 
 ```bash
 cargo embed
 ```
 
+- Add crates to work with HAL
+
+```bash
+cargo add nrf52833-hal
+cargo add embedded-hal
+```
+
+
 ## reference
 
 - [Embedded Rust setup explained](https://www.youtube.com/watch?v=TOAynddiu5M)
+- [Blinking an LED: Embedded Rust ecosystem explored](https://www.youtube.com/watch?v=A9wvA_S6m7Y)
+- [HAL for the nRF51, nRF52 and nRF91 families of microcontrollers](https://github.com/nrf-rs/nrf-hal)
 
 ## attachments
 
