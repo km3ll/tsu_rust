@@ -11,7 +11,7 @@ use panic_halt as _;
 
 #[entry]
 fn main() -> ! {
-    let p: Peripherals = pac::Peripherals::take().unwrap();
+    let p: Peripherals = pac::Pe    ripherals::take().unwrap();
     let port0: Parts = hal::gpio::p0::Parts::new(p.P0);
     let _col1 = port0.p0_28.into_push_pull_output(Level::Low);
     let mut row1 = port0.p0_21.into_push_pull_output(Level::Low);
