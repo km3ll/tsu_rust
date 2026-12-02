@@ -4,6 +4,7 @@
 
 - [Let's Get Rusty Bootcamp](lets_get_rusty)
 - [Packt Introduction to Rust](packt_m01_introduction)
+- [Packt Intermediate Rust](packt_m02_intermediate)
 - [Rusty Microbit](rustymicrobit)
 - [The Book](the_book)
 
