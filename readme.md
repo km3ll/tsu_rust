@@ -5,6 +5,7 @@
 - [Let's Get Rusty Bootcamp](lets_get_rusty)
 - [Packt Introduction to Rust](packt_m01_introduction)
 - [The Book](the_book)
+- [Rusty Microbit](rustymicrobit)
 
 ### books
 
@@ -24,5 +25,4 @@
 - [lgr_tests_integration](exploratory/lgr_tests_integration)
 - [lgr_workspace_blog](exploratory/lgr_workspace_blog)
 - [restaurant](exploratory/restaurant)
-- [rustymicrobit](exploratory/rustymicrobit)
 - [zip](exploratory/zip)
