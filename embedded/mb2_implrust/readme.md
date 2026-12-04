@@ -18,3 +18,4 @@ Embedded Rust Programming with Microbit
 ## references
 
 - [impl Rust for Microbit](https://mb2.implrust.com/)
+- [ImplRust Free Books](https://implrust.com/resources/free-rust-books/)
