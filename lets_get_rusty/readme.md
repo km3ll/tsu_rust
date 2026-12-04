@@ -103,11 +103,11 @@ docker build .
     - u03 Trait bounds
     - u04 Super traits
     - u05 Trait objects
-[ºº]
     - u06 Deriving traits
     - u07 The orphan rule
   - c02 Advanced memory management
     - u01 Concrete lifetimes
+[ºº]
     - u02 Generic lifetimes
     - u03 Structs and lifetime elision
     - u04 Box smart pointer
