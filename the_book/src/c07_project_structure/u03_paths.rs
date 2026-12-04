@@ -3,8 +3,7 @@
 mod front_of_house {
 	pub mod hosting {
 		pub fn add_to_waitlist() {
-			println!("Paths");
-			println!(" > added to waitlist");
+			println!(" > func: added to waitlist");
 		}
 	}
 }
@@ -26,6 +25,7 @@ mod restaurant {
 
 	impl Breakfast {
 		pub fn summer(toast: &str) -> Breakfast {
+			println!(" > func: constructor");
 			Breakfast {
 				toast: String::from(toast),
 				seasonal_fruit: String::from("peaches"),
@@ -35,18 +35,18 @@ mod restaurant {
 
 	pub mod front_of_house {
 		pub fn deliver_order() {
-			println!(" > order delivered");
+			println!(" > func: order delivered");
 		}
 	}
 
 	pub mod back_of_house {
 		pub fn fix_incorrect_order() {
-			println!("Paths");
 			cook_order();
+			println!(" > func: order fixed");
 			super::front_of_house::deliver_order();
 		}
 		fn cook_order() {
-			println!(" > order cooked");
+			println!(" > func: order cooked");
 		}
 	}
 }
@@ -63,7 +63,7 @@ fn paths_definition() {
 	let n1 = r#"
 	---
 	pod: Paths
-	- Both absolute and relative paths have identifiers separated by double colons (`::`)
+	- Both `absolute` and `relative` paths have identifiers separated by double colons (`::`)
 	- Absolute path: the full path starting from a crate root
 	- Relative path: starts from the current module and uses `self`, `super` or an identifier
 	- Using the `crate` name is like using `/` to start from the filesystem root
@@ -77,12 +77,14 @@ fn paths_modules() {
 	---
 	pod: Modules
 	- Items in parent module can't use the private items inside child modules
-	- Items in child modules can use the items in their ancertor modules
+	- Items in child modules can use the items in their ancestor modules
 	- Child modules can see the context in which they're defined
 	- Making a module public (`pub`) doesn't make its contents public
 	---"#;
 	println!("{n1}");
 
+	println!("Paths");
+	println!(" > main");
 	front_of_house::hosting::add_to_waitlist();
 }
 
@@ -110,6 +112,8 @@ fn paths_super() {
 	---"#;
 	println!("{n1}");
 
+	println!("Paths");
+	println!(" > main");
 	restaurant::back_of_house::fix_incorrect_order()
 }
 
@@ -123,8 +127,9 @@ fn paths_structs() {
 	println!("{n1}");
 
 	println!("Paths");
+
 	let meal = restaurant::Breakfast::summer("Rye");
-	println!(" > struct meal: {meal:?}");
+	println!(" > main: meal: {meal:?}");
 }
 
 fn paths_enums() {
@@ -137,7 +142,7 @@ fn paths_enums() {
 
 	println!("Paths");
 	let appetizer = restaurant::Appetizer::Salad;
-	println!(" enum appetizer: {appetizer:?}");
+	println!(" > main appetizer: {appetizer:?}");
 }
 
 #[cfg(test)]
