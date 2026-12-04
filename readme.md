@@ -5,13 +5,14 @@
 - [Let's Get Rusty Bootcamp](lets_get_rusty)
 - [Packt Introduction to Rust](packt_m01_introduction)
 - [Packt Intermediate Rust](packt_m02_intermediate)
-- [Rusty Microbit](rustymicrobit)
 - [The Book](the_book)
 
-### books
+### embedded
 
-- [Embedded MB2 Discovery](books/discovery_mb2)
-- [Embedded Rust](books/embedded_rust)
+- [Embedded MB2 Discovery](embedded/discovery_mb2)
+- [Embedded Rust](embedded/embedded_rust)
+- [Impl Rust For Microbit](embedded/mb2_implrust)
+- [Rusty Microbit](embedded/rustymicrobit)
 
 ### exploratory
 
