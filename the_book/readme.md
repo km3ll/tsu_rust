@@ -129,10 +129,10 @@ The Rust Programming Language
   - u01 Packages and Crates
   - u02 Defining Modules to Control Scope and Privacy
   - u03 Paths for Referring to an Item in the Module Tree
-[°°]
   - u04 Bringing Paths Into Scope with the use keyword
   - u05 Separating Modules into Different Files
 - c08 Common Collections
+[°°]
   - u01 Storing Lists of Values with Vectors
   - u02 Storing UTF-8 Encoded Text with Strings
   - u03 Storing Keys with Associated Values in Hash Maps

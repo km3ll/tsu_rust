@@ -8,7 +8,7 @@ pub mod c04_ownership;
 pub mod c05_structured_data;
 pub mod c06_pattern_matching;
 pub mod c07_project_structure;
-pub mod c08;
+pub mod c08_common_collections;
 pub mod c09;
 pub mod c10;
 pub mod c11;
