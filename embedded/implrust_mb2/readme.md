@@ -1,4 +1,4 @@
-# mb2_implrust
+# implrust_mb2
 
 Embedded Rust Programming with Microbit
 

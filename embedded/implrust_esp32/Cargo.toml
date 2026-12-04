@@ -1,5 +1,5 @@
 [package]
-name = "esp32_implrust"
+name = "implrust_esp32"
 version = "0.1.0"
 edition = "2024"
 

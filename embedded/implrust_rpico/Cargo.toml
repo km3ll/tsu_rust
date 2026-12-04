@@ -1,5 +1,5 @@
 [package]
-name = "mb2_implrust"
+name = "implrust_rpico"
 version = "0.1.0"
 edition = "2024"
 

@@ -11,7 +11,9 @@
 
 - [Embedded MB2 Discovery](embedded/discovery_mb2)
 - [Embedded Rust](embedded/embedded_rust)
-- [Impl Rust For Microbit](embedded/mb2_implrust)
+- [Impl Rust For ESP32](embedded/implrust_esp32)
+- [Impl Rust For Microbit](embedded/implrust_mb2)
+- [Impl Rust For Raspberry Pi Pico](embedded/implrust_rpico)
 - [Rusty Microbit](embedded/rustymicrobit)
 
 ### exploratory

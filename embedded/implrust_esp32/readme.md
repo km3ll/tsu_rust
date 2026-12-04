@@ -1,4 +1,4 @@
-# esp32_implrust
+# implrust_esp32
 
 Embedded Rust Programming with ESP32
 
