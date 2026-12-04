@@ -1,0 +1,20 @@
+# mb2_implrust
+
+Embedded Rust Programming with Microbit
+
+## commands
+
+```bash
+cargo run
+```
+
+## content
+
+```
+[ºº]
+Embedded Rust Programming with Microbit
+```
+
+## references
+
+- [impl Rust for Microbit](https://mb2.implrust.com/)
