@@ -138,10 +138,10 @@ The Rust Programming Language
 - c09 Error Handling
   - u01 Unrecoverable Errors with panic!
   - u02 Recoverable Errors with Result
-[°°]
   - u03 To panic! or Not to panic!
 - c10 Generic Types, Traits, and Lifetimes
   - u01 Generic Data Types
+[°°]
   - u02 Defining Shared Behavior with Traits
   - u03 Validating References with Lifetimes
 - c11 Writing Automated Tests
