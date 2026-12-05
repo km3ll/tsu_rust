@@ -135,9 +135,9 @@ The Rust Programming Language
   - u01 Storing Lists of Values with Vectors
   - u02 Storing UTF-8 Encoded Text with Strings
   - u03 Storing Keys with Associated Values in Hash Maps
-[°°]
 - c09 Error Handling
   - u01 Unrecoverable Errors with panic!
+[°°]
   - u02 Recoverable Errors with Result
   - u03 To panic! or Not to panic!
 - c10 Generic Types, Traits, and Lifetimes
