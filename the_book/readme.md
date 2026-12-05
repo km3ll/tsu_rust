@@ -137,8 +137,8 @@ The Rust Programming Language
   - u03 Storing Keys with Associated Values in Hash Maps
 - c09 Error Handling
   - u01 Unrecoverable Errors with panic!
-[°°]
   - u02 Recoverable Errors with Result
+[°°]
   - u03 To panic! or Not to panic!
 - c10 Generic Types, Traits, and Lifetimes
   - u01 Generic Data Types
