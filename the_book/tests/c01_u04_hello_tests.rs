@@ -3,10 +3,12 @@ mod common;
 
 #[test]
 fn it_adds_two() {
-	println!("> test: 'add_two(3)'");
+	println!("Integration Tests");
+
+	println!(" > main");
 	common::setup();
 
-	let r1 = add_two(3);
-	println!("> test: result '${r1}'");
-	assert_eq!(5, r1)
+	let result = add_two(3);
+	println!(" > main: result: {result}");
+	assert_eq!(5, result)
 }

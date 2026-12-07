@@ -1,3 +1,3 @@
 pub fn setup() {
-	println!("> common: set-up");
+	println!(" > func: common set-up");
 }
