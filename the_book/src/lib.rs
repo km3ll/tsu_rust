@@ -11,7 +11,7 @@ pub mod c07_project_structure;
 pub mod c08_common_collections;
 pub mod c09_error_handling;
 pub mod c10_generics;
-pub mod c11;
+pub mod c11_automated_tests;
 pub mod c12;
 pub mod c13;
 pub mod c14;
