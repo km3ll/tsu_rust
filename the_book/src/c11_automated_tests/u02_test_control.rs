@@ -2,7 +2,8 @@
 
 fn test_control_definition() {
 	let n1 = r#"
-	pod: Cargo test
+	---
+	pod: Cargo Test
 	- Compiles code in test mode
 	- Runs all the tests in parallel
 	- Some conmmand line options go to 'cargo test' and others to the test binary
@@ -10,7 +11,7 @@ fn test_control_definition() {
 	- The module in which a test appears becomes part of the test's name
 	- We can run all the tests in a module by filtering on the module's name
 	- We can ignore a test unless specifically requested with `#[ignore]`
-	---
+
 	cmd:
 	- `cargo test --help`
 	- `cargo test -- --help`
@@ -35,6 +36,7 @@ mod tests {
 	#[test]
 	#[ignore]
 	fn run_test_control_ignored() {
-		println!("Tests: ignored unless specifically requested");
+		println!("Ignored Test");
+		println!(" > ignored unless specifically requested");
 	}
 }
