@@ -154,12 +154,12 @@ The Rust Programming Language
   - u04 Adding Functionality with Test Driven Development (TDD)
   - u05 Working with Environment Variables
   - u06 Redirecting Errors to Standard Error
-[°°]
 - c13 Functional Language Features: Iterators and Closures
   - u01 Closures
   - u02 Processing a Series of Items with Iterators
   - u03 Improving Our I/O Project
   - u04 Performance in Loops vs Iterators
+[°°]
 - c14 More about Cargo and Crates.io
   - u01 Customizing Builds with Release Profiles
   - u02 Publishing a Crate to Crates.io
