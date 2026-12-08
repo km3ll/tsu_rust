@@ -1,6 +1,6 @@
 # the_book
 
-[The Rust Programming Language](https://doc.rust-lang.org/book/ch02-00-guessing-game-tutorial.html#handling-potential-failure-with-result)
+[The Rust Programming Language](https://doc.rust-lang.org/book/title-page.html)
 
 - [commands](#commands)
 - [error-codes](#error-codes)
@@ -129,7 +129,6 @@ The Rust Programming Language
   - u01 Packages and Crates
   - u02 Defining Modules to Control Scope and Privacy
   - u03 Paths for Referring to an Item in the Module Tree
-[°°]
   - u04 Bringing Paths Into Scope with the use keyword
   - u05 Separating Modules into Different Files
 - c08 Common Collections
@@ -148,6 +147,7 @@ The Rust Programming Language
   - u01 How to Write Tests
   - u02 Controlling How Tests Are Run
   - u03 Test Organization
+[°°]
 - c12 An I/O Project: Building a Command Line Program
   - u01 Accepting Command Line Arguments
   - u02 Reading a File

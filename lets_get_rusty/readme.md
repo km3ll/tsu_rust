@@ -107,9 +107,9 @@ docker build .
     - u07 The orphan rule
   - c02 Advanced memory management
     - u01 Concrete lifetimes
-[ºº]
     - u02 Generic lifetimes
     - u03 Structs and lifetime elision
+[ºº]
     - u04 Box smart pointer
     - u05 Rc smart pointer
     - u06 RefCell smart pointer

@@ -1,0 +1,9 @@
+Minigrep
+ > main: args: ["target/debug/minigrep", "to", "files/poem.txt"]
+ > impl: build()
+ > main: config: Config { query: "to", path: "files/poem.txt", ignore_case: false }
+ > func: run()
+ > func: search()
+ > func: found 2 matches
+   Are you nobody, too?
+   How dreary to be somebody!
