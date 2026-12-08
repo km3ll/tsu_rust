@@ -10,13 +10,13 @@ fn main() {
     // dbg!(&args);
 
     let config = Config::build(&args).unwrap_or_else(|err| {
-        println!(" > main: problem parsing arguments: {err}");
+        eprintln!("Problem parsing arguments: {err}");
         process::exit(1)
     });
     println!(" > main: config: {config:?}");
 
     if let Err(err) = run(config) {
-        println!(" > main: error: {err}");
+        eprintln!("Application error: {err}");
         process::exit(1)
     }
 }
@@ -88,6 +88,16 @@ mod tests {
         macro: `unimplemented!()`
         - Indicates unimplemented code by panicking with a message of "not implemented"
         - Allows your code to type-check, which is useful if you are prototyping
+
+        pod: Command Line Programs
+        - Are expected to send error messages to the standard error stream
+        - We can still see error messages on the screen even if we redirect the standard output stream to a file
+
+        macro: `eprintln!()`
+        - Prints to the standard error, with a newline
+        - Equivalent to the `println!` macro, except that output goes to `io::stderr` instead of `io::stdout`
+        - Use `eprintln!` only for error and progress messages.
+        - Use `println!` instead for the primary output of your program.
         ---"#;
         println!("{n1}");
     }
