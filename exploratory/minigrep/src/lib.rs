@@ -1,6 +1,18 @@
 pub fn search<'a>(query: &str, contents: &'a str) -> Vec<&'a str> {
     //unimplemented!();
     println!(" > func: search()");
+    contents
+        .lines()
+        .filter(|line| {
+            println!(" > func: filter()");
+            line.contains(query)
+        })
+        .collect()
+}
+
+pub fn search_v1<'a>(query: &str, contents: &'a str) -> Vec<&'a str> {
+    //unimplemented!();
+    println!(" > func: search()");
     let mut results = Vec::new();
 
     for line in contents.lines() {

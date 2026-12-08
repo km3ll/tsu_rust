@@ -5,11 +5,7 @@ use std::{env, error::Error, fs, process};
 fn main() {
     println!("Minigrep");
 
-    let args: Vec<String> = env::args().collect();
-    println!(" > main: args: {args:?}");
-    // dbg!(&args);
-
-    let config = Config::build(&args).unwrap_or_else(|err| {
+    let config = Config::build(env::args()).unwrap_or_else(|err| {
         eprintln!("Problem parsing arguments: {err}");
         process::exit(1)
     });
@@ -29,14 +25,22 @@ pub struct Config {
 }
 
 impl Config {
-    fn build(args: &[String]) -> Result<Config, &'static str> {
+    fn build(mut args: impl Iterator<Item = String>) -> Result<Config, &'static str> {
         println!(" > impl: build()");
-        if args.len() < 3 {
-            return Err("not enough arguments");
-        }
 
-        let query: String = args[1].clone();
-        let path: String = args[2].clone();
+        println!(" > impl: next()");
+        args.next();
+
+        let query = match args.next() {
+            Some(arg) => arg,
+            None => return Err("Didn't get a query string"),
+        };
+
+        let path = match args.next() {
+            Some(arg) => arg,
+            None => return Err("Didn't get a file path"),
+        };
+
         let ignore_case = env::var("IGNORE_CASE").is_ok();
 
         Ok(Config {
@@ -84,7 +88,7 @@ mod tests {
         - A call to `panic!()` is more appropriate for a programming problem than a usage problem
         - Many programmers expect `new()` functions to never fail
         - The `build()` function can do validations and return a `Result` type
-        
+
         macro: `unimplemented!()`
         - Indicates unimplemented code by panicking with a message of "not implemented"
         - Allows your code to type-check, which is useful if you are prototyping
