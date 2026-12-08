@@ -28,5 +28,6 @@
 - [lgr_tests_benchmark](exploratory/lgr_tests_benchmark)
 - [lgr_tests_integration](exploratory/lgr_tests_integration)
 - [lgr_workspace_blog](exploratory/lgr_workspace_blog)
+- [minigrep](exploratory/minigrep)
 - [restaurant](exploratory/restaurant)
 - [zip](exploratory/zip)

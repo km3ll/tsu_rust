@@ -1,6 +1,6 @@
 # the_book
 
-[The Rust Programming Language](https://doc.rust-lang.org/book/ch02-00-guessing-game-tutorial.html#handling-potential-failure-with-result)
+[The Rust Programming Language](https://doc.rust-lang.org/book/title-page.html)
 
 - [commands](#commands)
 - [error-codes](#error-codes)
@@ -146,8 +146,8 @@ The Rust Programming Language
 - c11 Writing Automated Tests
   - u01 How to Write Tests
   - u02 Controlling How Tests Are Run
-[°°]
   - u03 Test Organization
+[°°]
 - c12 An I/O Project: Building a Command Line Program
   - u01 Accepting Command Line Arguments
   - u02 Reading a File
