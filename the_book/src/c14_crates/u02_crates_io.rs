@@ -56,7 +56,7 @@ fn crates_yanking() {
 ///
 /// ```
 /// let arg: i32 = 10;
-/// let answer: i32 = the_book::c14::u02_crates_io::add_one(arg);
+/// let answer: i32 = the_book::c14_crates::u02_crates_io::add_one(arg);
 ///
 /// assert_eq!(11, answer);
 /// ```
