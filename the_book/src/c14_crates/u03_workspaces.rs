@@ -2,6 +2,7 @@
 
 fn workspaces() {
 	let n1 = r#"
+	---
 	pod: Workspaces
 	- To split your package further into multiple library crates
 	- A set of packages that share the same Cargo.lock and output directory

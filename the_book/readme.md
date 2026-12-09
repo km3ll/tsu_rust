@@ -14,7 +14,11 @@
 cargo clean
 cargo fmt
 cargo build
+cargo build --release
 cargo test
+
+# listing subcommands
+cargo --list
 
 # target/debug
 cargo run

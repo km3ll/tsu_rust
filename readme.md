@@ -30,4 +30,5 @@
 - [lgr_workspace_blog](exploratory/lgr_workspace_blog)
 - [minigrep](exploratory/minigrep)
 - [restaurant](exploratory/restaurant)
+- [workspaces](exploratory/workspaces)
 - [zip](exploratory/zip)
