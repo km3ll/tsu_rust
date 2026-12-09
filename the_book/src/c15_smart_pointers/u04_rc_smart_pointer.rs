@@ -11,8 +11,9 @@ enum List {
 
 fn rc_smart_pointer() {
 	let n1 = r#"
-	pod: Rc<T> Reference Counting
-	- Keeps track of the number of immutable references to a value to determine whether or not the value is still in use.
+	---
+	pod: Reference Counted Smart Pointer Rc<T>
+	- Keeps track of the number of immutable references to a value to determine whether or not the value is still in use
 	- When the last person leaves the room, they turn off the TV
 	- To allocate some data on the heap for multiple parts to read and we can't determine at compile time which part will finish using the data last
 	- Is only for use in single-threaded scenarios
@@ -25,20 +26,24 @@ fn rc_smart_pointer() {
 }
 
 fn rc_cons() {
-	println!("Rc: counts of a");
+	println!("Rc Smart Pointer");
 
-	let a: Rc<List> = Rc::new(Cons(5, Rc::new(Cons(10, Rc::new(Nil)))));
-	println!(" > after a: {}", Rc::strong_count(&a));
+	let l1: Rc<List> = Rc::new(Cons(5, Rc::new(Cons(10, Rc::new(Nil)))));
+	println!(" > outer: l1: {l1:?}");
+	println!(" > outer: l1: strong_count: {}", Rc::strong_count(&l1));
 
 	{
-		let b = Cons(3, Rc::clone(&a));
-		println!(" > after b inner scope: {}", Rc::strong_count(&a));
+		let l2 = Cons(3, Rc::clone(&l1));
+		println!(" > inner: l2: {l2:?}");
+		println!(" > inner: l1: strong_count: {}", Rc::strong_count(&l1));
 	}
 
-	println!(" > after b outer scope: {}", Rc::strong_count(&a));
+	println!(" > outer: l1: strong_count: {}", Rc::strong_count(&l1));
 
-	let c = Cons(4, Rc::clone(&a));
-	println!(" > after c: {}", Rc::strong_count(&a));
+	let l3 = Cons(4, Rc::clone(&l1));
+	println!(" > outer: l3: {l3:?}");
+
+	println!(" > outer: l1: strong_count: {}", Rc::strong_count(&l1));
 }
 
 #[cfg(test)]

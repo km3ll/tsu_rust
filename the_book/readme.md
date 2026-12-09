@@ -167,11 +167,11 @@ The Rust Programming Language
   - u01 Customizing Builds with Release Profiles
   - u02 Publishing a Crate to Crates.io
   - u03 Cargo Workspaces
-[°°]
 - c15 Smart Pointers
   - u01 Using Box<T> to Point to Data on the Heap
   - u02 Treating Smart Pointers Like Regular References
   - u03 Running Code on Cleanup with the Drop Trait
+[°°]
   - u04 Rc<T> The Reference Counted Smart Pointer
   - u05 RefCell<T> and the Interior Mutability Pattern
   - u06 Reference Cycles Can Leak Memory
