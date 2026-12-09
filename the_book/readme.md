@@ -163,11 +163,11 @@ The Rust Programming Language
   - u02 Processing a Series of Items with Iterators
   - u03 Improving Our I/O Project
   - u04 Performance in Loops vs Iterators
-[°°]
 - c14 More about Cargo and Crates.io
   - u01 Customizing Builds with Release Profiles
   - u02 Publishing a Crate to Crates.io
   - u03 Cargo Workspaces
+[°°]
 - c15 Smart Pointers
   - u01 Using Box<T> to Point to Data on the Heap
   - u02 Treating Smart Pointers Like Regular References

@@ -1,6 +1,6 @@
 //! # Using Box<T> to Point to Data on the Heap
 
-use crate::c15::u01_box_smart_pointer::List::{Cons, Nil};
+use crate::c15_smart_pointers::u01_box_smart_pointer::List::{Cons, Nil};
 
 fn smart_pointers() {
 	let n1 = r#"

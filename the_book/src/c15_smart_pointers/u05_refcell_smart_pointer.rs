@@ -1,6 +1,6 @@
 //! # RefCell<T> and the Interior Mutability Pattern
 
-use crate::c15::u05_refcell_smart_pointer::List::{Cons, Nil};
+use crate::c15_smart_pointers::u05_refcell_smart_pointer::List::{Cons, Nil};
 use std::cell::RefCell;
 use std::rc::Rc;
 

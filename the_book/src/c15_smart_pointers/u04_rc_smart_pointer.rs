@@ -1,6 +1,6 @@
 //! # Rc<T> The Reference Counted Smart Pointer
 
-use crate::c15::u04_rc_smart_pointer::List::{Cons, Nil};
+use crate::c15_smart_pointers::u04_rc_smart_pointer::List::{Cons, Nil};
 use std::rc::Rc;
 
 #[derive(Debug)]
