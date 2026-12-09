@@ -2,9 +2,10 @@
 
 fn crates_io() {
 	let n1 = r#"
+	---
 	pod: Documentation Comments
 	- The HTML displays the documentation comments for public API items
-	- Use three slashes and support Markdown notation
+	- Use three slashes `///` and support Markdown notation
 	- Sections that crate authors commonly use: Panics, Errors and Safety
 	- Running 'cargo test' runs the code examples as tests
 	---"#;
@@ -13,6 +14,7 @@ fn crates_io() {
 
 fn crates_documentation() {
 	let n1 = r#"
+	---
 	pod: Contained Item Comments
 	- Using comment //! we're documenting the item that container this comment. In this case module 'u02_crates_io'
 	---"#;
@@ -21,6 +23,7 @@ fn crates_documentation() {
 
 fn crates_re_exporting() {
 	let n1 = r#"
+	---
 	pod: Exporting Public APIs
 	- You can re-export items to make a public structure that's different from your native structure
 	- A common use of 'pub use' is to re-export definitions of a dependency in the current crate
@@ -30,10 +33,11 @@ fn crates_re_exporting() {
 
 fn crates_publishing() {
 	let n1 = r#"
+	---
 	pod: Publishing a Crate
-	- Run the 'cargo login' command, which uses your API token and stores it locally in '.cargo/credentials.toml'
-	- Add metadata in the [package] section of Cargo.toml
-	- A publish are permanent
+	- Run the 'cargo login' command, which uses your API token and stores it locally in `.cargo/credentials.toml`
+	- Add metadata in the `[package]` section of Cargo.toml
+	- All publish are permanent
 	- To publish a new version, change the version value in your Cargo.toml file and republish
 	---"#;
 	println!("{n1}");
@@ -41,6 +45,7 @@ fn crates_publishing() {
 
 fn crates_yanking() {
 	let n1 = r#"
+	---
 	pod: Yanking a Version
 	- Prevents any future projects from adding a version as new dependency
 	- All projects with a Cargo.lock will not break, and any future Cargo.lock files will not use the yanked version
@@ -56,7 +61,7 @@ fn crates_yanking() {
 ///
 /// ```
 /// let arg: i32 = 10;
-/// let answer: i32 = the_book::c14::u02_crates_io::add_one(arg);
+/// let answer: i32 = the_book::c14_crates::u02_crates_io::add_one(arg);
 ///
 /// assert_eq!(11, answer);
 /// ```
