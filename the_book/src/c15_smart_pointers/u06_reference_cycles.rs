@@ -5,10 +5,12 @@ use std::rc::{Rc, Weak};
 
 fn ref_cycles() {
 	let n1 = r#"
+	---
 	pod: Memory Leak
 	- Memory that is never cleaned up
-	- Items that refer to each other in a cycle. The reference count of each item never reaches Zero (0), and the values are never dropped
-	---
+	- Items that refer to each other in a cycle. 
+	- The reference count of each item never reaches Zero (0), and the values are never dropped
+	
 	pod: Weak<T>
 	- Strong references are how you can share ownership of an Rc<T> instance
 	- Weak references don't express an ownership relationship, and their count doesn't affect when an Rc<T> instance is cleaned up
@@ -16,7 +18,7 @@ fn ref_cycles() {
 	- When you call Rc::downgrade you get a Weak<T>, which increases the weak_count
 	- The Rc<T> uses weak_count to keep track of Weak<T> references
 	- The upgrade method on a Weak<T> returns an Option<Rc<T>> to check whether the Rc<T> value has been dropped or not
-	---
+
 	pod: Tree Data Structure
 	- A parent node should own its children
 	- If a parent node is dropped, its child nodes should be dropped as well
@@ -56,7 +58,7 @@ fn weak_references() {
 	println!("   > strong: {}", Rc::strong_count(&branch));
 	println!("   > weak: {}", Rc::weak_count(&branch));
 
-	println!("Weak References: branch linked to leaf");
+	println!("Weak References Branch Linked to Leaf");
 	*leaf.parent.borrow_mut() = Rc::downgrade(&branch);
 
 	println!(" > leaf");
