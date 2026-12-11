@@ -15,5 +15,5 @@ pub mod c11_automated_tests;
 pub mod c12_mini_grep;
 pub mod c13_functional_features;
 pub mod c14_crates;
-pub mod c15;
+pub mod c15_smart_pointers;
 pub mod c16;
