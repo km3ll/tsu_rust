@@ -116,10 +116,10 @@ docker build .
   - c03 Understanding error handling
     - u01 Unrecoverable errors
     - u02 Recoverable errors
-[ºº]
     - u03 Propagating errors
     - u04 Result and Option
     - u05 Multiple error types
+[ºº]
   - c04 Advanced error handling
     - u01 Overview of error handling
     - u02 Basic error handling
