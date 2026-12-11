@@ -176,6 +176,34 @@ The Rust Programming Language
   - u06 Reference Cycles Can Leak Memory
 [°°]
 - c16 Fearless Concurrency
+  - u01 Using Threads to Run Code Simultaneously
+  - u02 Transfer Data Between Threads with Message Passing
+  - u03 Shared-State Concurrency
+  - u04 Extensible Concurrency with Send and Sync
+- c17 Fundamentals of Asynchronous Programming: Async, Await, Futures, and Streams
+  - u01 Futures and the Async Syntax
+  - u02 Applying Concurrency with Async
+  - u03 Yielding Control to the Runtime
+  - u04 Streams: Futures in Sequence
+  - u05 A Closer Look at the Traits for Async
+  - u06 Putting It All Together: Futures, Tasks, and Threads
+- c18 Object-Oriented Programming Features
+  - u01 Characteristics of Object-Oriented Languages
+  - u02 Using Trait Objects to Abstract over Shared Behavior
+  - u03 Implementing an Object-Oriented Design Pattern
+- c19 Patterns and Matching
+  - u01 All the Places Patterns Can Be Used
+  - u02 Refutability: Whether a Pattern Might Fail to Match
+  - u03 Pattern Syntax
+- c20 Advanced Features
+  - u01 Unsafe Rust
+  - u02 Advanced Traits
+  - u03 Advanced Types
+  - u04 Advanced Functions and Closures
+- c21 Final Project: Building a Multithreaded Web Server
+  - u01 Building a Single-Threaded Web Server
+  - u02 From a Single-Threaded to a Multithreaded Server
+  - u03 Graceful Shutdown and Cleanup 
 ```
 
 ## references
