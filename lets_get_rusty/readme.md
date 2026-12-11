@@ -109,13 +109,14 @@ docker build .
     - u01 Concrete lifetimes
     - u02 Generic lifetimes
     - u03 Structs and lifetime elision
-[ºº]
     - u04 Box smart pointer
     - u05 Rc smart pointer
     - u06 RefCell smart pointer
+    - u07 DeRef Coercion
   - c03 Understanding error handling
     - u01 Unrecoverable errors
     - u02 Recoverable errors
+[ºº]
     - u03 Propagating errors
     - u04 Result and Option
     - u05 Multiple error types

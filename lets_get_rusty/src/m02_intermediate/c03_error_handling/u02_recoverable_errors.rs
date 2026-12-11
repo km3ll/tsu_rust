@@ -3,6 +3,7 @@
 use std::{fs::File, io::Read};
 
 fn get_user(id: String) -> Result<u32, String> {
+    println!(" > func: get_user()");
     if id.is_empty() {
         Err(String::from("ID cannot be empty"))
     } else {
@@ -12,39 +13,60 @@ fn get_user(id: String) -> Result<u32, String> {
 
 fn recoverable_errors_basic() {
     let n1 = r#"
-    pod: enum: Result
+    ---
+    enum: `Result`
     - Variants: Ok(T), Err(E)
     - Methods: unwrap(), expect(msg)
     ---"#;
     println!("{n1}");
 
+    println!("Recoverable Errors");
+
     let r1: Result<u32, String> = get_user(String::from(""));
-    println!("r1: {:?}", r1);
+    println!(" > main: r1: {r1:?}");
+
     let r2: Result<u32, String> = get_user(String::from("1100"));
-    println!("r2: {:?}", r2);
+    println!(" > main: r2: {r2:?}");
 }
 
 fn recoverable_errors_file() {
-    let r1: Result<File, std::io::Error> = File::open("example.txt");
-    println!("r1: {:?}", r1);
+    println!("Recoverable Errors");
+    let path = "example.txt";
+    let r1: Result<File, std::io::Error> = File::open(path);
+    println!(" > path: {path:?}, r1: {r1:?}");
 }
 
 fn recoverable_errors_match() {
+    println!("Match of Recoverable Errors");
     let r1: Result<File, std::io::Error> = File::open("example.txt");
     let file = match r1 {
-        Ok(file) => file,
+        Ok(file) => {
+            println!(" > ok");
+            file
+        }
         Err(error) => {
+            println!(" > error: {error:?}");
             panic!("Failed to open file: {:?}", error);
         }
     };
 }
 
 fn recoverable_errors_unwrap() {
-    let file: File = File::open("example.txt").unwrap();
+    println!("Unwrap Recoverable Errors");
+
+    let path = "example.txt";
+    println!(" > path: {path:?}");
+
+    let file: File = File::open(path).unwrap();
 }
 
 fn recoverable_errors_expect() {
-    let file: File = File::open("example.txt").expect("Failed to open file.");
+    println!("Expect Recoverable Errors");
+
+    let path = "example.txt";
+    println!(" > path: {path:?}");
+
+    let file: File = File::open(path).expect("Failed to open file.");
 }
 
 #[cfg(test)]
