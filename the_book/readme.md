@@ -177,8 +177,8 @@ The Rust Programming Language
 - c16 Fearless Concurrency
   - u01 Using Threads to Run Code Simultaneously
   - u02 Transfer Data Between Threads with Message Passing
-[°°]
   - u03 Shared-State Concurrency
+[°°]
   - u04 Extensible Concurrency with Send and Sync
 - c17 Fundamentals of Asynchronous Programming: Async, Await, Futures, and Streams
   - u01 Futures and the Async Syntax
@@ -222,6 +222,7 @@ The Rust Programming Language
 - [The rustc Book](https://doc.rust-lang.org/rustc/what-is-rustc.html)
   - [tests](https://doc.rust-lang.org/rustc/tests/index.html)
 - [The Rust Standard Library](https://doc.rust-lang.org/stable/std/)
-  - [Module collections](https://doc.rust-lang.org/std/collections/index.html)
+  - [Collections Module](https://doc.rust-lang.org/std/collections/index.html)
   - [Struct Vec](https://doc.rust-lang.org/std/vec/struct.Vec.html)
+  - [Atomic Module](https://doc.rust-lang.org/std/sync/atomic/index.html)
 - [The Rustonomicon](https://doc.rust-lang.org/nomicon/intro.html)
