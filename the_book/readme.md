@@ -178,8 +178,8 @@ The Rust Programming Language
   - u01 Using Threads to Run Code Simultaneously
   - u02 Transfer Data Between Threads with Message Passing
   - u03 Shared-State Concurrency
-[°°]
   - u04 Extensible Concurrency with Send and Sync
+[°°]
 - c17 Fundamentals of Asynchronous Programming: Async, Await, Futures, and Streams
   - u01 Futures and the Async Syntax
   - u02 Applying Concurrency with Async

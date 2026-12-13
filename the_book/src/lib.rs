@@ -17,7 +17,7 @@ pub mod c13_functional_features;
 pub mod c14_crates;
 pub mod c15_smart_pointers;
 pub mod c16_fearless_concurrency;
-pub mod c17;
+pub mod c17_async_programming;
 pub mod c18;
 pub mod c19;
 pub mod c20;
