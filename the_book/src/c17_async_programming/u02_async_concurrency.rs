@@ -1,6 +1,6 @@
-//! # Futures and the Async Syntax
+//! # Applying Concurrency with Async
 
-fn futures_async_() {
+fn concurrency_() {
 	let n1 = r#"
 	---
 	pod: 
@@ -14,6 +14,6 @@ mod tests {
 
 	#[test]
 	fn run_() {
-		futures_async_();
+		concurrency_();
 	}
 }

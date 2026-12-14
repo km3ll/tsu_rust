@@ -7,7 +7,7 @@ fn async_fundamentals() {
 	- An abstraction that lets us express our code in terms of potential pausing points and eventual results
 	- Takes care of the details of coordination for us
 
-	pod: CPU-Bound or Compute-Bbound Operation
+	pod: CPU-Bound or Compute-Bound Operation
 	- Limited by the computer’s potential data processing speed within the CPU or GPU, and how much of that speed it can dedicate to the operation
 	- Example: a video export
 

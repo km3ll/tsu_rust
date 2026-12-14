@@ -1,0 +1,21 @@
+# hello_async
+
+[Futures and the Async Syntax](https://doc.rust-lang.org/book/ch17-01-futures-and-syntax.html)
+
+## commands
+
+```bash
+cargo run -- "https://www.rust-lang.org" "http://www.google.com"
+```
+
+## result
+
+```
+ > main: args: ["target/debug/hello_async", "https://www.rust-lang.org", "http://www.google.com"]
+ > async fn: get_response()
+ > async fn: get_response()
+ > async fn: get_title()
+ > main: url 'https://www.rust-lang.org' returned first
+ > main: its page title was: '
+            Rust Programming Language
+```
