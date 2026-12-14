@@ -180,9 +180,9 @@ The Rust Programming Language
   - u03 Shared-State Concurrency
   - u04 Extensible Concurrency with Send and Sync
 - c17 Fundamentals of Asynchronous Programming: Async, Await, Futures, and Streams
-[°°]
   - u01 Futures and the Async Syntax
   - u02 Applying Concurrency with Async
+[°°]
   - u03 Yielding Control to the Runtime
   - u04 Streams: Futures in Sequence
   - u05 A Closer Look at the Traits for Async
