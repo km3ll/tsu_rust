@@ -182,8 +182,8 @@ The Rust Programming Language
 - c17 Fundamentals of Asynchronous Programming: Async, Await, Futures, and Streams
   - u01 Futures and the Async Syntax
   - u02 Applying Concurrency with Async
+  - u03 Working With Any Number of Futures
 [°°]
-  - u03 Yielding Control to the Runtime
   - u04 Streams: Futures in Sequence
   - u05 A Closer Look at the Traits for Async
   - u06 Putting It All Together: Futures, Tasks, and Threads
