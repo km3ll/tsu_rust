@@ -184,12 +184,12 @@ The Rust Programming Language
   - u02 Applying Concurrency with Async
   - u03 Working With Any Number of Futures
   - u04 Streams: Futures in Sequence
-[°°]
   - u05 A Closer Look at the Traits for Async
   - u06 Putting It All Together: Futures, Tasks, and Threads
 - c18 Object-Oriented Programming Features
   - u01 Characteristics of Object-Oriented Languages
   - u02 Using Trait Objects to Abstract over Shared Behavior
+[°°]
   - u03 Implementing an Object-Oriented Design Pattern
 - c19 Patterns and Matching
   - u01 All the Places Patterns Can Be Used

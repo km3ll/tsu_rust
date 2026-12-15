@@ -20,6 +20,7 @@
 
 - [backyard](exploratory/backyard)
 - [hello_async](exploratory/hello_async)
+- [hello_gui](exploratory/hello_gui)
 - [guessing_game](exploratory/guessing_game)
 - [learning_axum](exploratory/learning_axum)
 - [learning_tokio](exploratory/learning_tokio)
