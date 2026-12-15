@@ -1,4 +1,4 @@
-# backup
+# zip
 
 ## askama
 
@@ -19,6 +19,7 @@
 ## books
 
 - [design_patterns](books/design_patterns)
+- [rust_by_example](books/rust_by_example)
 
 ## bootcamp
 
@@ -41,11 +42,3 @@
 ## client
 
 - [pod_cli](client/pod_cli)
-
-## references
-
-- [the_book](the_book/the_book)
-- [minigrep_v1](the_book/minigrep_v1)
-- [minigrep_v2](the_book/minigrep_v2)
-- [rust_by_example](the_book/rust_by_example)
-- [workspace](the_book/workspace)

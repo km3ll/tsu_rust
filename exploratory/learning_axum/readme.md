@@ -39,3 +39,42 @@ RUST_LOG=default_level,module_path=level
 
 - [GitHub: project_solution](https://github.com/brooks-builds/full-stack-todo-rust-course/tree/main/backend/rust/axum/project_solution)
 - [GitHub: tokio-rs/axum](https://github.com/tokio-rs/axum)
+
+## tree
+
+```
+.
+├── Cargo.lock
+├── Cargo.toml
+├── config
+│   └── config.yaml
+├── docker
+│   ├── docker-compose.yml
+│   └── local-data
+│       ├── pgadmin
+│       └── postgres
+├── migrations
+│   ├── 20261009012241_ddl.sql
+│   └── 20261009034410_init_zettels.sql
+├── readme.md
+├── rustfmt.toml
+└── src
+    ├── http
+    │   ├── dtos.rs
+    │   ├── handlers.rs
+    │   └── mod.rs
+    ├── init
+    │   ├── app.rs
+    │   ├── config.rs
+    │   ├── database.rs
+    │   ├── env.rs
+    │   ├── logging.rs
+    │   └── mod.rs
+    ├── lib.rs
+    ├── main.rs
+    ├── persistence
+    │   ├── mod.rs
+    │   ├── models.rs
+    │   └── repositories.rs
+    └── tempo.rs
+```
