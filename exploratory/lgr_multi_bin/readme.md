@@ -2,6 +2,8 @@
 
 Let's Get Rusty: Multi-Binary Project
 
+## tree
+
 ```
 .
 ├── Cargo.lock

@@ -2,6 +2,8 @@
 
 Let's Get Rusty: Multi-Module Project
 
+## tree
+
 ```
 .
 ├── Cargo.lock

@@ -19,3 +19,14 @@ cargo run -- "https://www.rust-lang.org" "http://www.google.com"
  > main: its page title was: '
             Rust Programming Language
 ```
+
+## tree
+
+```
+.
+├── Cargo.lock
+├── Cargo.toml
+├── readme.md
+└── src
+    └── main.rs
+```

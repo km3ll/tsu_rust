@@ -7,3 +7,18 @@
 ```bash
 cargo fmt && cargo run
 ```
+
+## tree
+
+```
+.
+├── Cargo.lock
+├── Cargo.toml
+├── readme.md
+└── src
+    ├── core
+    │   ├── game.rs
+    │   └── mod.rs
+    ├── lib.rs
+    └── main.rs
+```

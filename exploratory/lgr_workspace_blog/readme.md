@@ -2,6 +2,8 @@
 
 Let's Get Rusty: Workspace
 
+## tree
+
 ```
 .
 ├── Cargo.lock

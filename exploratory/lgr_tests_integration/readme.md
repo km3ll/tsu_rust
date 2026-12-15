@@ -2,6 +2,8 @@
 
 Let's Get Rusty: How to test and document
 
+## tree
+
 ```
 .
 ├── Cargo.lock
