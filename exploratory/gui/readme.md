@@ -1,6 +1,6 @@
-# hello_gui
+# gui
 
-[The Book / Using Trait Objects to Abstract over Shared Behavior](https://doc.rust-lang.org/book/ch18-02-trait-objects.html)
+[The Book / 18.2. Using Trait Objects to Abstract over Shared Behavior](https://doc.rust-lang.org/book/ch18-02-trait-objects.html)
 
 ## commands
 
