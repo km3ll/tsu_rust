@@ -6,6 +6,14 @@
 - [Packt Introduction to Rust](packt_m01_introduction)
 - [Packt Intermediate Rust](packt_m02_intermediate)
 - [The Book](the_book)
+  - [backyard](exploratory/backyard)
+  - [blog](exploratory/blog)
+  - [hello_async](exploratory/hello_async)
+  - [guessing_game](exploratory/guessing_game)
+  - [gui](exploratory/gui)
+  - [minigrep](exploratory/minigrep)
+  - [restaurant](exploratory/restaurant)
+  - [workspaces](exploratory/workspaces)
 
 ### embedded
 
@@ -18,10 +26,6 @@
 
 ### exploratory
 
-- [backyard](exploratory/backyard)
-- [hello_async](exploratory/hello_async)
-- [hello_gui](exploratory/hello_gui)
-- [guessing_game](exploratory/guessing_game)
 - [learning_axum](exploratory/learning_axum)
 - [learning_tokio](exploratory/learning_tokio)
 - [lgr_features_draw](exploratory/lgr_features_draw)
@@ -30,7 +34,4 @@
 - [lgr_tests_benchmark](exploratory/lgr_tests_benchmark)
 - [lgr_tests_integration](exploratory/lgr_tests_integration)
 - [lgr_workspace_blog](exploratory/lgr_workspace_blog)
-- [minigrep](exploratory/minigrep)
-- [restaurant](exploratory/restaurant)
-- [workspaces](exploratory/workspaces)
 - [zip](exploratory/zip)

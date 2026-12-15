@@ -1,4 +1,4 @@
-use hello_gui::{Button, Screen, SelectBox};
+use gui::{Button, Screen, SelectBox};
 
 fn main() {
     println!("Trait Objects");

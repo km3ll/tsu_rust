@@ -1,6 +1,6 @@
 # hello_async
 
-[Futures and the Async Syntax](https://doc.rust-lang.org/book/ch17-01-futures-and-syntax.html)
+[Teh Book / 17.1. Futures and the Async Syntax](https://doc.rust-lang.org/book/ch17-01-futures-and-syntax.html)
 
 ## commands
 
