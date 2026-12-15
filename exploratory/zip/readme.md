@@ -26,7 +26,7 @@
 - [bootcamp-project](bootcamp-project)
 - [lets_get_rusty](bootcamp/lets_get_rusty)
 
-### chapters
+#### chapters
 
 - [p01_basic](bootcamp/p01_basic) <!-- projects: library and binary crate --> 
 - [p02_in_line](bootcamp/p02_in_line) <!-- in-line definitions --> 
@@ -41,10 +41,6 @@
 ## client
 
 - [pod_cli](client/pod_cli)
-
-## coursera
-
-- [packt_masterclass](coursera/packt_masterclass)
 
 ## references
 
