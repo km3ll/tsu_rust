@@ -9,6 +9,7 @@ license = "MIT OR Apache-2.0"
 config = { version = "0.15.19" }
 rand = {  version = "0.8.5"}
 serde = { version = "1.0.219", features = ["derive"] }
+trpl = "0.3.0"
 
 [profile.dev]
 opt-level = 0

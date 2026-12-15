@@ -179,12 +179,12 @@ The Rust Programming Language
   - u02 Transfer Data Between Threads with Message Passing
   - u03 Shared-State Concurrency
   - u04 Extensible Concurrency with Send and Sync
-[°°]
 - c17 Fundamentals of Asynchronous Programming: Async, Await, Futures, and Streams
   - u01 Futures and the Async Syntax
   - u02 Applying Concurrency with Async
-  - u03 Yielding Control to the Runtime
+  - u03 Working With Any Number of Futures
   - u04 Streams: Futures in Sequence
+[°°]
   - u05 A Closer Look at the Traits for Async
   - u06 Putting It All Together: Futures, Tasks, and Threads
 - c18 Object-Oriented Programming Features
@@ -212,6 +212,7 @@ The Rust Programming Language
 - [Cargo documentation](https://doc.rust-lang.org/cargo/)
 - [Cargo profiles](https://doc.rust-lang.org/cargo/reference/profiles.html)
 - [Clippy](https://doc.rust-lang.org/stable/clippy/index.html)
+- [crate: trpl](https://github.com/rust-lang/book/tree/main/packages/trpl)
 - [mdBook](https://rust-lang.github.io/mdBook/index.html)
 - [Rust API Guidelines](https://rust-lang.github.io/api-guidelines/)
 - [Rust By Example](https://doc.rust-lang.org/rust-by-example/index.html)
