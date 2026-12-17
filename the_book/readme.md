@@ -189,9 +189,9 @@ The Rust Programming Language
 - c18 Object-Oriented Programming Features
   - u01 Characteristics of Object-Oriented Languages
   - u02 Using Trait Objects to Abstract over Shared Behavior
-[°°]
   - u03 Implementing an Object-Oriented Design Pattern
 - c19 Patterns and Matching
+[°°]
   - u01 All the Places Patterns Can Be Used
   - u02 Refutability: Whether a Pattern Might Fail to Match
   - u03 Pattern Syntax

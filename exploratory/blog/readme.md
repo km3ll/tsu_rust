@@ -5,9 +5,20 @@
 ## commands
 
 ```bash
+cargo run
 ```
 
 ## tree
 
 ```
+.
+├── Cargo.lock
+├── Cargo.toml
+├── readme.md
+├── src
+│   ├── lib.rs
+│   ├── lib_v2.rs
+│   └── main.rs
+└── tests
+    └── lib_tests.rs
 ```

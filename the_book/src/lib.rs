@@ -19,5 +19,5 @@ pub mod c15_smart_pointers;
 pub mod c16_fearless_concurrency;
 pub mod c17_async_programming;
 pub mod c18_object_oriented;
-pub mod c19;
+pub mod c19_pattern_matching;
 pub mod c20;
