@@ -192,8 +192,8 @@ The Rust Programming Language
   - u03 Implementing an Object-Oriented Design Pattern
 - c19 Patterns and Matching
   - u01 All the Places Patterns Can Be Used
-[°°]
   - u02 Refutability: Whether a Pattern Might Fail to Match
+[°°]
   - u03 Pattern Syntax
 - c20 Advanced Features
   - u01 Unsafe Rust
