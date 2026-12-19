@@ -68,6 +68,11 @@ rustc --explain E0382
 rustc --version
 rustup update
 rustup doc
+
+# unsafe
+rustup +nightly component add miri
+cargo +nightly miri run
+cargo +nightly miri test
 ```
 
 ## error-codes
@@ -194,9 +199,9 @@ The Rust Programming Language
   - u01 All the Places Patterns Can Be Used
   - u02 Refutability: Whether a Pattern Might Fail to Match
   - u03 Pattern Syntax
-[°°]
 - c20 Advanced Features
   - u01 Unsafe Rust
+[°°]
   - u02 Advanced Traits
   - u03 Advanced Types
   - u04 Advanced Functions and Closures
@@ -214,6 +219,8 @@ The Rust Programming Language
 - [Clippy](https://doc.rust-lang.org/stable/clippy/index.html)
 - [crate: trpl](https://github.com/rust-lang/book/tree/main/packages/trpl)
 - [mdBook](https://rust-lang.github.io/mdBook/index.html)
+- [Miri](https://github.com/rust-lang/miri)
+- [Rust ABI Support](https://doc.rust-lang.org/reference/items/external-blocks.html#abi)
 - [Rust API Guidelines](https://rust-lang.github.io/api-guidelines/)
 - [Rust By Example](https://doc.rust-lang.org/rust-by-example/index.html)
 - [Rust Playground](https://play.rust-lang.org)
