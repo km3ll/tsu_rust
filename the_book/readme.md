@@ -201,10 +201,11 @@ The Rust Programming Language
   - u03 Pattern Syntax
 - c20 Advanced Features
   - u01 Unsafe Rust
-[°°]
   - u02 Advanced Traits
+[°°]
   - u03 Advanced Types
   - u04 Advanced Functions and Closures
+  - u05 Macros
 - c21 Final Project: Building a Multithreaded Web Server
   - u01 Building a Single-Threaded Web Server
   - u02 From a Single-Threaded to a Multithreaded Server
