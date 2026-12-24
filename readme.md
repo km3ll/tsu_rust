@@ -39,9 +39,9 @@
 ### lgr
 
 - [Let's Get Rusty Bootcamp](lgr/lets_get_rusty)
-  - [lgr_features_draw](lgr/projects/lgr_features_draw)
-  - [lgr_multi_bin](lgr/projects/lgr_multi_bin)
-  - [lgr_multi_mod](lgr/projects/lgr_multi_mod)
-  - [lgr_tests_benchmark](lgr/projects/lgr_tests_benchmark)
-  - [lgr_tests_integration](lgr/projects/lgr_tests_integration)
-  - [lgr_workspace_blog](lgr/projects/lgr_workspace_blog)
+  - [lgr_features_draw](lgr/lets_get_rusty_projects/lgr_features_draw)
+  - [lgr_multi_bin](lgr/lets_get_rusty_projects/lgr_multi_bin)
+  - [lgr_multi_mod](lgr/lets_get_rusty_projects/lgr_multi_mod)
+  - [lgr_tests_benchmark](lgr/lets_get_rusty_projects/lgr_tests_benchmark)
+  - [lgr_tests_integration](lgr/lets_get_rusty_projects/lgr_tests_integration)
+  - [lgr_workspace_blog](lgr/lets_get_rusty_projects/lgr_workspace_blog)
