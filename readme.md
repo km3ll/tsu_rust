@@ -1,8 +1,7 @@
 # tsu_rust
 
-### current
+### basics
 
-- [Let's Get Rusty Bootcamp](lets_get_rusty)
 - [The Book](the_book)
   - [backyard](exploratory/backyard)
   - [blog](exploratory/blog)
@@ -14,6 +13,7 @@
   - [minigrep](exploratory/minigrep)
   - [restaurant](exploratory/restaurant)
   - [workspaces](exploratory/workspaces)
+- [Let's Get Rusty Bootcamp](lets_get_rusty)
 
 ### embedded
 
