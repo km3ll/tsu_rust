@@ -6,4 +6,5 @@
 
 ```bash
 cargo new hello_macro --lib
+cargo new hello_macro_derive
 ```
