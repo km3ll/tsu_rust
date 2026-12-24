@@ -1,18 +1,28 @@
 # tsu_rust
 
-### basics
+### books
 
 - [The Book](the_book)
-  - [backyard](exploratory/backyard)
-  - [blog](exploratory/blog)
-  - [hello_async](exploratory/hello_async)
-  - [hello_macro](exploratory/hello_macro)
-  - [hello_macro_pancakes](exploratory/hello_macro_pancakes)
-  - [guessing_game](exploratory/guessing_game)
-  - [gui](exploratory/gui)
-  - [minigrep](exploratory/minigrep)
-  - [restaurant](exploratory/restaurant)
-  - [workspaces](exploratory/workspaces)
+  - [backyard](the_book_projects/backyard)
+  - [blog](the_book_projects/blog)
+  - [guessing_game](the_book_projects/guessing_game)
+  - [gui](the_book_projects/gui)
+  - [hello_async](the_book_projects/hello_async)
+  - [hello_macro](the_book_projects/hello_macro)
+  - [hello_macro_pancakes](the_book_projects/hello_macro_pancakes)
+  - [minigrep](the_book_projects/minigrep)
+  - [restaurant](the_book_projects/restaurant)
+  - [workspaces](the_book_projects/workspaces)
+
+### coursera
+
+- Packt Masterclass
+  - [Introduction and Core Concepts](coursera/masterclass/m01_introduction)
+  - [Intermediate and Advanced Concepts](coursera/masterclass/m02_intermediate)
+  - [Advanced and Real-World Applications](coursera/masterclass/m03_advanced)
+
+
+
 - [Let's Get Rusty Bootcamp](lets_get_rusty)
 
 ### embedded
@@ -36,7 +46,3 @@
 - [lgr_workspace_blog](exploratory/lgr_workspace_blog)
 - [zip](exploratory/zip)
 
-### packt
-
-- [Coursera: Introduction to Rust](packt/packt_m01_introduction)
-- [Coursera: Intermediate Rust](packt/packt_m02_intermediate)

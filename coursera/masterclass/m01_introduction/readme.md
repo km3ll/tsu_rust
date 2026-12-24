@@ -1,4 +1,4 @@
-# packt_m1_introduction
+# m01_introduction
 
 [°°] Packt: Rust Programming Masterclass 
 

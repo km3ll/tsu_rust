@@ -1,4 +1,4 @@
-# packt_m2_intermediate
+# m02_intermediate
 
 [°°] Packt: Rust Programming Masterclass
 
