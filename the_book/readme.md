@@ -201,10 +201,11 @@ The Rust Programming Language
   - u03 Pattern Syntax
 - c20 Advanced Features
   - u01 Unsafe Rust
-[°°]
   - u02 Advanced Traits
   - u03 Advanced Types
   - u04 Advanced Functions and Closures
+  - u05 Macros
+[°°]
 - c21 Final Project: Building a Multithreaded Web Server
   - u01 Building a Single-Threaded Web Server
   - u02 From a Single-Threaded to a Multithreaded Server
@@ -226,6 +227,7 @@ The Rust Programming Language
 - [Rust Playground](https://play.rust-lang.org)
 - [Semantic Versioning 2.0.0](https://semver.org/)
 - [The Linux Foundation’s SPDX License List](https://spdx.org/licenses/)
+- [The Little Book of Rust Macros](https://lukaswirth.dev/tlborm/)
 - [The Rust Programming Language](https://doc.rust-lang.org/book/title-page.html)
 - [The rustc Book](https://doc.rust-lang.org/rustc/what-is-rustc.html)
   - [tests](https://doc.rust-lang.org/rustc/tests/index.html)
