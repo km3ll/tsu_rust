@@ -7,3 +7,14 @@
 ```bash
 cargo run
 ```
+
+## tree
+
+```
+.
+├── Cargo.lock
+├── Cargo.toml
+├── readme.md
+└── src
+    └── main.rs
+```
