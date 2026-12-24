@@ -16,7 +16,7 @@
 
 ### coursera
 
-- Packt Masterclass
+- Masterclass by Packt
   - [Introduction and Core Concepts](coursera/masterclass/m01_introduction)
   - [Intermediate and Advanced Concepts](coursera/masterclass/m02_intermediate)
   - [Advanced and Real-World Applications](coursera/masterclass/m03_advanced)
