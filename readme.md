@@ -3,8 +3,6 @@
 ### current
 
 - [Let's Get Rusty Bootcamp](lets_get_rusty)
-- [Packt Introduction to Rust](packt_m01_introduction)
-- [Packt Intermediate Rust](packt_m02_intermediate)
 - [The Book](the_book)
   - [backyard](exploratory/backyard)
   - [blog](exploratory/blog)
@@ -37,3 +35,8 @@
 - [lgr_tests_integration](exploratory/lgr_tests_integration)
 - [lgr_workspace_blog](exploratory/lgr_workspace_blog)
 - [zip](exploratory/zip)
+
+### packt
+
+- [Coursera: Introduction to Rust](packt/packt_m01_introduction)
+- [Coursera: Intermediate Rust](packt/packt_m02_intermediate)
