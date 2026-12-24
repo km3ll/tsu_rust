@@ -1,21 +1,25 @@
 # tsu_rust
 
-### current
+### books
 
-- [Let's Get Rusty Bootcamp](lets_get_rusty)
-- [Packt Introduction to Rust](packt_m01_introduction)
-- [Packt Intermediate Rust](packt_m02_intermediate)
-- [The Book](the_book)
-  - [backyard](exploratory/backyard)
-  - [blog](exploratory/blog)
-  - [hello_async](exploratory/hello_async)
-  - [hello_macro](exploratory/hello_macro)
-  - [hello_macro_pancakes](exploratory/hello_macro_pancakes)
-  - [guessing_game](exploratory/guessing_game)
-  - [gui](exploratory/gui)
-  - [minigrep](exploratory/minigrep)
-  - [restaurant](exploratory/restaurant)
-  - [workspaces](exploratory/workspaces)
+- [The Book](books/the_book)
+  - [backyard](books/the_book_projects/backyard)
+  - [blog](books/the_book_projects/blog)
+  - [guessing_game](books/the_book_projects/guessing_game)
+  - [gui](books/the_book_projects/gui)
+  - [hello_async](books/the_book_projects/hello_async)
+  - [hello_macro](books/the_book_projects/hello_macro)
+  - [hello_macro_pancakes](books/the_book_projects/hello_macro_pancakes)
+  - [minigrep](books/the_book_projects/minigrep)
+  - [restaurant](books/the_book_projects/restaurant)
+  - [workspaces](books/the_book_projects/workspaces)
+
+### coursera
+
+- Masterclass by Packt
+  - [Introduction and Core Concepts](coursera/masterclass/m01_introduction)
+  - [Intermediate and Advanced Concepts](coursera/masterclass/m02_intermediate)
+  - [Advanced and Real-World Applications](coursera/masterclass/m03_advanced)
 
 ### embedded
 
@@ -30,10 +34,14 @@
 
 - [learning_axum](exploratory/learning_axum)
 - [learning_tokio](exploratory/learning_tokio)
-- [lgr_features_draw](exploratory/lgr_features_draw)
-- [lgr_multi_bin](exploratory/lgr_multi_bin)
-- [lgr_multi_mod](exploratory/lgr_multi_mod)
-- [lgr_tests_benchmark](exploratory/lgr_tests_benchmark)
-- [lgr_tests_integration](exploratory/lgr_tests_integration)
-- [lgr_workspace_blog](exploratory/lgr_workspace_blog)
 - [zip](exploratory/zip)
+
+### lgr
+
+- [Let's Get Rusty Bootcamp](lgr/lets_get_rusty)
+  - [lgr_features_draw](lgr/lets_get_rusty_projects/lgr_features_draw)
+  - [lgr_multi_bin](lgr/lets_get_rusty_projects/lgr_multi_bin)
+  - [lgr_multi_mod](lgr/lets_get_rusty_projects/lgr_multi_mod)
+  - [lgr_tests_benchmark](lgr/lets_get_rusty_projects/lgr_tests_benchmark)
+  - [lgr_tests_integration](lgr/lets_get_rusty_projects/lgr_tests_integration)
+  - [lgr_workspace_blog](lgr/lets_get_rusty_projects/lgr_workspace_blog)

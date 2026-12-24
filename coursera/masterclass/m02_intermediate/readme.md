@@ -1,4 +1,4 @@
-# packt_m2_intermediate
+# m02_intermediate
 
 [°°] Packt: Rust Programming Masterclass
 
@@ -19,7 +19,7 @@ cargo test
 ```
 - c02 Intermediate Rust Programming and Advances Concepts
   - m01 Introduction
-    - QIP
+[°°]
 ```
 
 ## references
