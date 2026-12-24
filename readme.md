@@ -9,6 +9,8 @@
   - [backyard](exploratory/backyard)
   - [blog](exploratory/blog)
   - [hello_async](exploratory/hello_async)
+  - [hello_macro](exploratory/hello_macro)
+  - [hello_macro_pancakes](exploratory/hello_macro_pancakes)
   - [guessing_game](exploratory/guessing_game)
   - [gui](exploratory/gui)
   - [minigrep](exploratory/minigrep)
