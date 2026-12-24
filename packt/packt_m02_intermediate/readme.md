@@ -19,7 +19,7 @@ cargo test
 ```
 - c02 Intermediate Rust Programming and Advances Concepts
   - m01 Introduction
-    - QIP
+[°°]
 ```
 
 ## references
