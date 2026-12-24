@@ -1,8 +1,7 @@
 # m02_intermediate
 
-[°°] Packt: Rust Programming Masterclass
-
-[Intermediate Rust Programming and Advances Concepts](https://www.coursera.org/learn/packt-intermediate-rust-programming-and-advanced-concepts-2ffa5)
+- [Rust Programming Masterclass from Beginner to Expert Specialization](https://www.coursera.org/specializations/packt-rust-programming-masterclass-from-beginner-to-expert)
+- [Intermediate Rust Programming and Advances Concepts](https://www.coursera.org/learn/packt-intermediate-rust-programming-and-advanced-concepts-2ffa5)
 
 ## commands
 
