@@ -17,9 +17,9 @@
 ### coursera
 
 - Masterclass by Packt
-  - [Introduction and Core Concepts](coursera/masterclass/m01_introduction)
-  - [Intermediate and Advanced Concepts](coursera/masterclass/m02_intermediate)
-  - [Advanced and Real-World Applications](coursera/masterclass/m03_advanced)
+  - [1. Introduction and Core Concepts](coursera/masterclass/m01_introduction)
+  - [2. Intermediate and Advanced Concepts](coursera/masterclass/m02_intermediate)
+  - [3. Advanced and Real-World Applications](coursera/masterclass/m03_advanced)
 
 ### embedded
 
