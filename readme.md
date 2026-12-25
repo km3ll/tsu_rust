@@ -12,7 +12,8 @@
   - [hello_macro_pancakes](books/the_book_projects/hello_macro_pancakes)
   - [minigrep](books/the_book_projects/minigrep)
   - [restaurant](books/the_book_projects/restaurant)
-  - [web_server](books/the_book_projects/web_server)
+  - [web_server_single_threaded](books/the_book_projects/web_server_single_threaded)
+  - [web_server_multi_threaded](books/the_book_projects/web_server_multi_threaded)
   - [workspaces](books/the_book_projects/workspaces)
 - [Rust By Example](books/rust_by_example)
 

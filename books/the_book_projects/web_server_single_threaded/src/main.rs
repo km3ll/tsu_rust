@@ -1,5 +1,5 @@
 use std::net::TcpListener;
-use web_server::handle_connection;
+use web_server_single_threaded::handle_connection;
 
 fn main() {
     let addr: &str = "127.0.0.1:7878";

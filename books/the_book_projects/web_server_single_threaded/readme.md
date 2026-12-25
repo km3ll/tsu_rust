@@ -1,4 +1,4 @@
-# web_server
+# web_server_single_threaded
 
 [The Rust Programming Language / 21.1. Building a Single-Threaded Web Server](https://doc.rust-lang.org/book/ch21-01-single-threaded.html)
 
