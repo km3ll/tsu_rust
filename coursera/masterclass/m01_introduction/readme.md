@@ -1,8 +1,7 @@
 # m01_introduction
 
-[°°] Packt: Rust Programming Masterclass 
-
-[Introduction to Rust Programming and Core Concepts](https://www.coursera.org/learn/packt-introduction-to-rust-programming-and-core-concepts-tb86d)
+- [Rust Programming Masterclass from Beginner to Expert Specialization](https://www.coursera.org/specializations/packt-rust-programming-masterclass-from-beginner-to-expert) 
+- [Introduction to Rust Programming and Core Concepts](https://www.coursera.org/learn/packt-introduction-to-rust-programming-and-core-concepts-tb86d)
 
 ## commands
 

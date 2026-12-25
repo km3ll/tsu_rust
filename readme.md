@@ -17,9 +17,9 @@
 ### coursera
 
 - Masterclass by Packt
-  - [Introduction and Core Concepts](coursera/masterclass/m01_introduction)
-  - [Intermediate and Advanced Concepts](coursera/masterclass/m02_intermediate)
-  - [Advanced and Real-World Applications](coursera/masterclass/m03_advanced)
+  - [1. Introduction and Core Concepts](coursera/masterclass/m01_introduction)
+  - [2. Intermediate and Advanced Concepts](coursera/masterclass/m02_intermediate)
+  - [3. Advanced and Real-World Applications](coursera/masterclass/m03_advanced)
 
 ### embedded
 
@@ -32,9 +32,16 @@
 
 ### exploratory
 
+- [askama_todos](exploratory/askama_todos)
+- [axum_postgres_crud](exploratory/axum_postgres_crud)
+- [axum_sqlite](exploratory/axum_sqlite)
+- [axum_web_server](exploratory/axum_web_server)
+- [base_app](exploratory/base_app)
+- [base_cli](exploratory/base_cli)
+- [design_patterns](exploratory/design_patterns)
 - [learning_axum](exploratory/learning_axum)
 - [learning_tokio](exploratory/learning_tokio)
-- [zip](exploratory/zip)
+- [rust_by_example](exploratory/rust_by_example)
 
 ### lgr
 
@@ -45,3 +52,4 @@
   - [lgr_tests_benchmark](lgr/lets_get_rusty_projects/lgr_tests_benchmark)
   - [lgr_tests_integration](lgr/lets_get_rusty_projects/lgr_tests_integration)
   - [lgr_workspace_blog](lgr/lets_get_rusty_projects/lgr_workspace_blog)
+  - [lgr_zip](lgr/lgr_zip)
