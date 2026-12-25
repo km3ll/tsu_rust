@@ -62,6 +62,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "bootcamp"
+version = "0.1.0"
+dependencies = [
+ "env_logger",
+ "log",
+ "rand",
+ "serde",
+ "serde_json",
+ "unicode-segmentation",
+]
+
+[[package]]
 name = "cfg-if"
 version = "1.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -142,18 +154,6 @@ dependencies = [
  "proc-macro2",
  "quote",
  "syn",
-]
-
-[[package]]
-name = "lets_get_rusty"
-version = "0.1.0"
-dependencies = [
- "env_logger",
- "log",
- "rand",
- "serde",
- "serde_json",
- "unicode-segmentation",
 ]
 
 [[package]]

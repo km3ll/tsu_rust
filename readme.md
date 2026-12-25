@@ -43,13 +43,15 @@
 - [learning_axum](exploratory/learning_axum)
 - [learning_tokio](exploratory/learning_tokio)
 
-### lgr
+### let's get rusty
 
-- [Let's Get Rusty Bootcamp](lgr/lets_get_rusty)
+- [Bootcamp](lets_get_rusty/bootcamp)
+  - [zip_backup](lets_get_rusty/zip_backup)
+
   - [lgr_features_draw](lgr/lets_get_rusty_projects/lgr_features_draw)
   - [lgr_multi_bin](lgr/lets_get_rusty_projects/lgr_multi_bin)
   - [lgr_multi_mod](lgr/lets_get_rusty_projects/lgr_multi_mod)
   - [lgr_tests_benchmark](lgr/lets_get_rusty_projects/lgr_tests_benchmark)
   - [lgr_tests_integration](lgr/lets_get_rusty_projects/lgr_tests_integration)
   - [lgr_workspace_blog](lgr/lets_get_rusty_projects/lgr_workspace_blog)
-  - [lgr_zip](lgr/lgr_zip)
+
