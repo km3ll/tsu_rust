@@ -1,4 +1,4 @@
-# lgr_tests_benchmark
+# tests_benchmark
 
 Let's Get Rusty: Benchmarking
 

@@ -1,4 +1,4 @@
-# lgr_multi_bin
+# multi_bin
 
 Let's Get Rusty: Multi-Binary Project
 

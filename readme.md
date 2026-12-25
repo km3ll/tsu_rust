@@ -46,12 +46,10 @@
 ### let's get rusty
 
 - [Bootcamp](lets_get_rusty/bootcamp)
-  - [zip_backup](lets_get_rusty/zip_backup)
-
-  - [lgr_features_draw](lgr/lets_get_rusty_projects/lgr_features_draw)
-  - [lgr_multi_bin](lgr/lets_get_rusty_projects/lgr_multi_bin)
-  - [lgr_multi_mod](lgr/lets_get_rusty_projects/lgr_multi_mod)
-  - [lgr_tests_benchmark](lgr/lets_get_rusty_projects/lgr_tests_benchmark)
-  - [lgr_tests_integration](lgr/lets_get_rusty_projects/lgr_tests_integration)
-  - [lgr_workspace_blog](lgr/lets_get_rusty_projects/lgr_workspace_blog)
-
+  - [features_draw](lets_get_rusty/bootcamp_projects/features_draw)
+  - [multi_bin](lets_get_rusty/bootcamp_projects/multi_bin)
+  - [multi_mod](lets_get_rusty/bootcamp_projects/multi_mod)
+  - [tests_benchmark](lets_get_rusty/bootcamp_projects/tests_benchmark)
+  - [tests_integration](lets_get_rusty/bootcamp_projects/tests_integration)
+  - [workspace_blog](lets_get_rusty/bootcamp_projects/workspace_blog)
+- [Zip Backup](lets_get_rusty/zip_backup)
