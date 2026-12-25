@@ -1,4 +1,4 @@
-# lgr_workspace_blog
+# workspace_blog
 
 Let's Get Rusty: Workspace
 

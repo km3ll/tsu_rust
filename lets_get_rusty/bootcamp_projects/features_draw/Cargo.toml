@@ -1,5 +1,5 @@
 [package]
-name = "lgr_features_draw"
+name = "features_draw"
 version = "0.1.0"
 edition = "2024"
 

@@ -1,4 +1,4 @@
-# lgr_features_draw
+# features_draw
 
 Let's Get Rusty: Project Features
 

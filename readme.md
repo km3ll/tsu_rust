@@ -13,6 +13,7 @@
   - [minigrep](books/the_book_projects/minigrep)
   - [restaurant](books/the_book_projects/restaurant)
   - [workspaces](books/the_book_projects/workspaces)
+- [Rust By Example](books/rust_by_example)
 
 ### coursera
 
@@ -41,15 +42,14 @@
 - [design_patterns](exploratory/design_patterns)
 - [learning_axum](exploratory/learning_axum)
 - [learning_tokio](exploratory/learning_tokio)
-- [rust_by_example](exploratory/rust_by_example)
 
-### lgr
+### let's get rusty
 
-- [Let's Get Rusty Bootcamp](lgr/lets_get_rusty)
-  - [lgr_features_draw](lgr/lets_get_rusty_projects/lgr_features_draw)
-  - [lgr_multi_bin](lgr/lets_get_rusty_projects/lgr_multi_bin)
-  - [lgr_multi_mod](lgr/lets_get_rusty_projects/lgr_multi_mod)
-  - [lgr_tests_benchmark](lgr/lets_get_rusty_projects/lgr_tests_benchmark)
-  - [lgr_tests_integration](lgr/lets_get_rusty_projects/lgr_tests_integration)
-  - [lgr_workspace_blog](lgr/lets_get_rusty_projects/lgr_workspace_blog)
-  - [lgr_zip](lgr/lgr_zip)
+- [Bootcamp](lets_get_rusty/bootcamp)
+  - [features_draw](lets_get_rusty/bootcamp_projects/features_draw)
+  - [multi_bin](lets_get_rusty/bootcamp_projects/multi_bin)
+  - [multi_mod](lets_get_rusty/bootcamp_projects/multi_mod)
+  - [tests_benchmark](lets_get_rusty/bootcamp_projects/tests_benchmark)
+  - [tests_integration](lets_get_rusty/bootcamp_projects/tests_integration)
+  - [workspace_blog](lets_get_rusty/bootcamp_projects/workspace_blog)
+- [Zip Backup](lets_get_rusty/zip_backup)

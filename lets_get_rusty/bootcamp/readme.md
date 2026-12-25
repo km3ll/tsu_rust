@@ -1,4 +1,4 @@
-# lets_get_rusty
+# bootcamp
 
 Let's Get Rusty Bootcamp
 

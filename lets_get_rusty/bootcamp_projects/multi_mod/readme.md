@@ -1,4 +1,4 @@
-# lgr_multi_mod
+# multi_mod
 
 Let's Get Rusty: Multi-Module Project
 
