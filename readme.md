@@ -13,6 +13,7 @@
   - [minigrep](books/the_book_projects/minigrep)
   - [restaurant](books/the_book_projects/restaurant)
   - [workspaces](books/the_book_projects/workspaces)
+- [Rust By Example](books/rust_by_example)
 
 ### coursera
 
@@ -41,7 +42,6 @@
 - [design_patterns](exploratory/design_patterns)
 - [learning_axum](exploratory/learning_axum)
 - [learning_tokio](exploratory/learning_tokio)
-- [rust_by_example](exploratory/rust_by_example)
 
 ### lgr
 
