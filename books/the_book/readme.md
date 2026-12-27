@@ -207,9 +207,9 @@ The Rust Programming Language
   - u05 Macros
 - c21 Final Project: Building a Multithreaded Web Server
   - u01 Building a Single-Threaded Web Server
-[°°]
   - u02 From a Single-Threaded to a Multithreaded Server
-  - u03 Graceful Shutdown and Cleanup 
+  - u03 Graceful Shutdown and Cleanup
+[°°] 
 ```
 
 ## references
