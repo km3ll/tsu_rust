@@ -12,6 +12,11 @@ cargo build --release
 cargo clippy # A collection of lints to catch common mistakes and improve your Rust code.
 cargo run
 cargo test
+
+# module tree
+cargo install cargo-modules
+cargo modules generate tree
+cargo modules generate tree --bin --types --fns
 ```
 
 ## content
@@ -20,9 +25,9 @@ cargo test
 - c02 Intermediate Rust Programming and Advances Concepts
   - m01 Rust Modules and Crates
     - u01 Rust Modules
-[°°]
     - u02 Cargo tools to Visualize Module Hierarchy
     - u03 Re-Exporting using Pub use
+[°°]    
     - u04 Using External Crates
     - u05 Publishing Your Crate
     - u06 Organizing Code with Rust Modules
@@ -80,6 +85,8 @@ cargo test
 
 ## references
 
-- [Clippy](https://doc.rust-lang.org/stable/clippy/index.html)
-- [GitHub: full specialization resources](https://github.com/PacktPublishing/Rust-Programming-Master-Class-from-Beginner-to-Expert)
-- [Rust / Playground](https://play.rust-lang.org)
+- [cargo: clippy](https://doc.rust-lang.org/stable/clippy/index.html)
+- [cargo: modules](https://lib.rs/crates/cargo-modules)
+- [crate: array_tools](https://doc.rust-lang.org/stable/clippy/index.html)
+- [github: full specialization resources](https://github.com/PacktPublishing/Rust-Programming-Master-Class-from-Beginner-to-Expert)
+- [page: Rust Playground](https://play.rust-lang.org)

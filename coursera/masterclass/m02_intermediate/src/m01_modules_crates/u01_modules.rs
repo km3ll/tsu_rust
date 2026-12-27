@@ -1,7 +1,7 @@
 //! # Rust Modules (Part 1)
 
 fn modules_crates() {
-	let n1 = r#"
+    let n1 = r#"
 	---
 	pod: Library Crates
 	- Don't have any entry points which means that we cannot run them directly
@@ -21,15 +21,15 @@ fn modules_crates() {
 	- By default fields within a struct are private even though the structure itself is public
 	- Making an enum public, will make all of its variants public
 	---"#;
-	println!("{n1}");
+    println!("{n1}");
 }
 
 #[cfg(test)]
 mod tests {
-	use super::*;
+    use super::*;
 
-	#[test]
-	fn run_modules_crates() {
-		modules_crates();
-	}
+    #[test]
+    fn run_modules_crates() {
+        modules_crates();
+    }
 }
