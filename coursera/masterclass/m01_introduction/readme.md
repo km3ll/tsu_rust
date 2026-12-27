@@ -64,7 +64,8 @@ cargo test
     - u05 Closures - Part 2
     - u06 Function Types
     - u07 Iterators - Part 1
-    - u08 Iterators - Part 2  
+    - u08 Iterators - Part 2
+[°°]
 ```
 
 ## references
