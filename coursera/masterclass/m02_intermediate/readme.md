@@ -2,6 +2,7 @@
 
 - [Rust Programming Masterclass from Beginner to Expert Specialization](https://www.coursera.org/specializations/packt-rust-programming-masterclass-from-beginner-to-expert)
 - [Intermediate Rust Programming and Advances Concepts](https://www.coursera.org/learn/packt-intermediate-rust-programming-and-advanced-concepts-2ffa5)
+- [GitHub: Rust-Programming-Master-Class-from-Beginner-to-Expert](https://github.com/PacktPublishing/Rust-Programming-Master-Class-from-Beginner-to-Expert)
 
 ## commands
 
@@ -16,16 +17,15 @@ cargo test
 ## content
 
 ```
-[°°]
 - c02 Intermediate Rust Programming and Advances Concepts
   - m01 Rust Modules and Crates
-    - u01 Rust Modules (Part 1)
-    - u02 Rust Modules (Part 2)
-    - u03 Cargo tools to Visualize Module Hierarchy
-    - u04 Re-Exporting using Pub use
-    - u05 Using External Crates
-    - u06 Publishing Your Crate
-    - u07 Organizing Code with Rust Modules
+    - u01 Rust Modules
+[°°]
+    - u02 Cargo tools to Visualize Module Hierarchy
+    - u03 Re-Exporting using Pub use
+    - u04 Using External Crates
+    - u05 Publishing Your Crate
+    - u06 Organizing Code with Rust Modules
   - m02 Smart Pointers
     - u01 Basics of Smart Pointers
     - u02 Box Smart Pointers and When to Use It
