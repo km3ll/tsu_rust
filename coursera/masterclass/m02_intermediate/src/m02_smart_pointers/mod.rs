@@ -2,3 +2,5 @@
 
 pub mod u01_smart_pointers;
 pub mod u02_box_smart_pointer;
+pub mod u03_custom;
+pub mod u04_singly_list;

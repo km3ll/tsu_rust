@@ -40,10 +40,10 @@ cargo publish --allow-dirty
   - m02 Smart Pointers
     - u01 Basics of Smart Pointers
     - u02 Box Smart Pointers and When to Use It
-[°°]    
     - u03 Refining Cons List and Custom-Defined Smart Pointers
     - u04 Singly Link List (Part 1)
     - u05 Singly Link List (Part 2)
+[°°]    
     - u06 Generics and Deref Coercion in Smart Pointers
     - u07 Rc Smart Pointer
     - u08 RefCell Smart Pointer
@@ -97,3 +97,4 @@ cargo publish --allow-dirty
 - [crate: array_tools](https://doc.rust-lang.org/stable/clippy/index.html)
 - [github: full specialization resources](https://github.com/PacktPublishing/Rust-Programming-Master-Class-from-Beginner-to-Expert)
 - [page: Rust Playground](https://play.rust-lang.org)
+- [page: Visualgo: visual data structures and algorithms](https://visualgo.net/en)
