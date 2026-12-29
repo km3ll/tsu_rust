@@ -5,7 +5,7 @@ fn external_array_tool() {
     let n1 = r#"
 	---
 	pod: The `array_tool` crate
-	- Usage, versions, dependencies, and dependent
+	- Usage, versions, dependencies, and dependents
 	---"#;
     println!("{n1}");
 

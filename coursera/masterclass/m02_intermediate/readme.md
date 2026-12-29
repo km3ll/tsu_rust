@@ -9,14 +9,21 @@
 ```bash
 cargo build
 cargo build --release
-cargo clippy # A collection of lints to catch common mistakes and improve your Rust code.
+cargo clippy
 cargo run
 cargo test
+
+# documentation
+cargo doc --open
 
 # module tree
 cargo install cargo-modules
 cargo modules generate tree
 cargo modules generate tree --bin --types --fns
+
+# crates.io
+cargo login <token>
+cargo publish --allow-dirty
 ```
 
 ## content
@@ -27,13 +34,13 @@ cargo modules generate tree --bin --types --fns
     - u01 Rust Modules
     - u02 Cargo tools to Visualize Module Hierarchy
     - u03 Re-Exporting using Pub use
-[°°]    
     - u04 Using External Crates
     - u05 Publishing Your Crate
     - u06 Organizing Code with Rust Modules
   - m02 Smart Pointers
     - u01 Basics of Smart Pointers
     - u02 Box Smart Pointers and When to Use It
+[°°]    
     - u03 Refining Cons List and Custom-Defined Smart Pointers
     - u04 Singly Link List (Part 1)
     - u05 Singly Link List (Part 2)
