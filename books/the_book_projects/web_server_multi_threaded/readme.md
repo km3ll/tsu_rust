@@ -7,10 +7,20 @@
 ```bash
 cargo check
 cargo run
+cargo doc --open
 ```
 
 ## tree
 
 ```
 .
+├── Cargo.lock
+├── Cargo.toml
+├── readme.md
+├── resources
+│   ├── 200.html
+│   └── 404.html
+└── src
+    ├── lib.rs
+    └── main.rs
 ```

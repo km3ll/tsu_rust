@@ -2,36 +2,48 @@
 
 - [Rust Programming Masterclass from Beginner to Expert Specialization](https://www.coursera.org/specializations/packt-rust-programming-masterclass-from-beginner-to-expert)
 - [Intermediate Rust Programming and Advances Concepts](https://www.coursera.org/learn/packt-intermediate-rust-programming-and-advanced-concepts-2ffa5)
+- [GitHub: Rust-Programming-Master-Class-from-Beginner-to-Expert](https://github.com/PacktPublishing/Rust-Programming-Master-Class-from-Beginner-to-Expert)
 
 ## commands
 
 ```bash
 cargo build
 cargo build --release
-cargo clippy # A collection of lints to catch common mistakes and improve your Rust code.
+cargo clippy
 cargo run
 cargo test
+
+# documentation
+cargo doc --open
+
+# module tree
+cargo install cargo-modules
+cargo modules generate tree
+cargo modules generate tree --bin --types --fns
+
+# crates.io
+cargo login <token>
+cargo publish --allow-dirty
 ```
 
 ## content
 
 ```
-[°°]
 - c02 Intermediate Rust Programming and Advances Concepts
   - m01 Rust Modules and Crates
-    - u01 Rust Modules (Part 1)
-    - u02 Rust Modules (Part 2)
-    - u03 Cargo tools to Visualize Module Hierarchy
-    - u04 Re-Exporting using Pub use
-    - u05 Using External Crates
-    - u06 Publishing Your Crate
-    - u07 Organizing Code with Rust Modules
+    - u01 Rust Modules
+    - u02 Cargo tools to Visualize Module Hierarchy
+    - u03 Re-Exporting using Pub use
+    - u04 Using External Crates
+    - u05 Publishing Your Crate
+    - u06 Organizing Code with Rust Modules
   - m02 Smart Pointers
     - u01 Basics of Smart Pointers
     - u02 Box Smart Pointers and When to Use It
     - u03 Refining Cons List and Custom-Defined Smart Pointers
     - u04 Singly Link List (Part 1)
     - u05 Singly Link List (Part 2)
+[°°]    
     - u06 Generics and Deref Coercion in Smart Pointers
     - u07 Rc Smart Pointer
     - u08 RefCell Smart Pointer
@@ -80,6 +92,9 @@ cargo test
 
 ## references
 
-- [Clippy](https://doc.rust-lang.org/stable/clippy/index.html)
-- [GitHub: full specialization resources](https://github.com/PacktPublishing/Rust-Programming-Master-Class-from-Beginner-to-Expert)
-- [Rust / Playground](https://play.rust-lang.org)
+- [cargo: clippy](https://doc.rust-lang.org/stable/clippy/index.html)
+- [cargo: modules](https://lib.rs/crates/cargo-modules)
+- [crate: array_tools](https://doc.rust-lang.org/stable/clippy/index.html)
+- [github: full specialization resources](https://github.com/PacktPublishing/Rust-Programming-Master-Class-from-Beginner-to-Expert)
+- [page: Rust Playground](https://play.rust-lang.org)
+- [page: Visualgo: visual data structures and algorithms](https://visualgo.net/en)

@@ -2,6 +2,7 @@
 
 - [Rust Programming Masterclass from Beginner to Expert Specialization](https://www.coursera.org/specializations/packt-rust-programming-masterclass-from-beginner-to-expert) 
 - [Introduction to Rust Programming and Core Concepts](https://www.coursera.org/learn/packt-introduction-to-rust-programming-and-core-concepts-tb86d)
+- [GitHub: Rust-Programming-Master-Class-from-Beginner-to-Expert](https://github.com/PacktPublishing/Rust-Programming-Master-Class-from-Beginner-to-Expert)
 
 ## commands
 
@@ -64,7 +65,8 @@ cargo test
     - u05 Closures - Part 2
     - u06 Function Types
     - u07 Iterators - Part 1
-    - u08 Iterators - Part 2  
+    - u08 Iterators - Part 2
+[°°]
 ```
 
 ## references
