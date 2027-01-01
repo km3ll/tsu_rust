@@ -45,8 +45,8 @@ cargo publish --allow-dirty
     - u05 Generics and Deref Coercion in Smart Pointers
     - u06 Rc Smart Pointer
     - u07 RefCell Smart Pointer
-[°°]    
     - u08 Doubly Link List
+[°°]    
     - u09 Reference Cycles Creating Memory Leakage
   - m03 Advanced Techniques
     - u01 Macros Basic
