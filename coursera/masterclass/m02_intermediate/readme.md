@@ -41,16 +41,15 @@ cargo publish --allow-dirty
     - u01 Basics of Smart Pointers
     - u02 Box Smart Pointers and When to Use It
     - u03 Refining Cons List and Custom-Defined Smart Pointers
-    - u04 Singly Link List (Part 1)
-    - u05 Singly Link List (Part 2)
+    - u04 Singly Link List 
+    - u05 Generics and Deref Coercion in Smart Pointers
 [°°]    
-    - u06 Generics and Deref Coercion in Smart Pointers
-    - u07 Rc Smart Pointer
-    - u08 RefCell Smart Pointer
-    - u09 Doubly Link List (Part 1)
-    - u10 Doubly Link List (Part 2)
-    - u11 Reference Cycles Creating Memory Leakage
-    - u12 Exploring Smart Pointers in Rust
+    - u06 Rc Smart Pointer
+    - u07 RefCell Smart Pointer
+    - u08 Doubly Link List (Part 1)
+    - u09 Doubly Link List (Part 2)
+    - u10 Reference Cycles Creating Memory Leakage
+    - u11 Exploring Smart Pointers in Rust
   - m03 Advanced Techniques
     - u01 Macros Basic
     - u02 Capturing Types
