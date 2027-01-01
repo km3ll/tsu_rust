@@ -43,13 +43,11 @@ cargo publish --allow-dirty
     - u03 Refining Cons List and Custom-Defined Smart Pointers
     - u04 Singly Link List 
     - u05 Generics and Deref Coercion in Smart Pointers
-[°°]    
     - u06 Rc Smart Pointer
     - u07 RefCell Smart Pointer
-    - u08 Doubly Link List (Part 1)
-    - u09 Doubly Link List (Part 2)
-    - u10 Reference Cycles Creating Memory Leakage
-    - u11 Exploring Smart Pointers in Rust
+[°°]    
+    - u08 Doubly Link List
+    - u09 Reference Cycles Creating Memory Leakage
   - m03 Advanced Techniques
     - u01 Macros Basic
     - u02 Capturing Types
