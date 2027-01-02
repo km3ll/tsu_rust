@@ -46,8 +46,8 @@ cargo publish --allow-dirty
     - u06 Rc Smart Pointer
     - u07 RefCell Smart Pointer
     - u08 Doubly Link List
-[°°]    
     - u09 Reference Cycles Creating Memory Leakage
+[°°]    
   - m03 Advanced Techniques
     - u01 Macros Basic
     - u02 Capturing Types
